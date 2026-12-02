@@ -362,4 +362,4 @@ AI tools were used as development assistance for understanding technical concept
 
 
 **Video**
-To watch the video please download Clipchamp and then watch
+Please watch the video regarding project demonstration.
