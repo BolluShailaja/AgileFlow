@@ -360,3 +360,6 @@ Swagger UI can be used to explore and test the backend REST APIs when the backen
 
 AI tools were used as development assistance for understanding technical concepts, troubleshooting errors, improving implementation, and preparing documentation.
 
+
+**Video**
+To watch the video please download Clipchamp and then watch
